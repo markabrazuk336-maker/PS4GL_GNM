@@ -2,7 +2,7 @@
 
 **OpenGL ES-style graphics for jailbroken PS4, running directly on the GPU through GNM. No Sony SDK.**
 
-[Русская версия](README.ru.md)
+[Русская версия/Russian version](README.ru.md)
 
 PS4GL_GNM is a small graphics driver for PS4 homebrew. You write ordinary `glXxx` calls, and the driver turns them into GPU command packets (PM4). It comes with its own GLSL-to-GCN shader compiler, which runs on your PC and is built on stock LLVM.
 
